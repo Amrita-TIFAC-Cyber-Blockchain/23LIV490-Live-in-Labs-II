@@ -70,3 +70,9 @@ Sustainable Development Strategies: A Resource Book. Organization for Economic C
 
 ### Acknowledgements
 This study was conducted as part of the **Amrita Live-in-Labs® Academic program**. The authors extend their sincere gratitude to the Amrita Live-in-Labs® Academic program for providing all the necessary support. The authors also express their profound gratitude to **Sri Mata Amritanandamayi Devi**, _Chancellor of Amrita Vishwa Vidyapeetham_, whose inspiration has guided the authors in performing selfless service to society. The authors thank the government officials of the  Ramanathapuram District; Amrita Vidyalayam, Ramanathapuram and all the stakeholders of the Thanichiyam Community for their participation and guidance throughout the study.
+
+### Social Media
+
+<a href="https://www.instagram.com/team.gramorph.lila/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Team GraMorph Instagram"/>
+</a>
